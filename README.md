@@ -1,6 +1,6 @@
 # Overview
 
-This project is used to generate benchmarks (large fattree topologies configured with bgp/ospf with shortest-path or valley-free routing policy) for distributed-batfish testing.
+This project is used to synthesize benchmarks (large fattree topologies configured with bgp/ospf with shortest-path or valley-free routing policy) for [S2 (ACM SIGCOMM 2025)](https://xjtu-netverify.github.io/papers/S2/s2_final_version.pdf). It builds on the [ACORN benchmark](https://github.com/divya-urs/ACORN_benchmarks/tree/main/datacenter) with some debugging and adjustment.
 
 ## OSPF fattrees
 For OSPF fattrees, there's no difference between shortest-path and valley-free.
